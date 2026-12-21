@@ -14,6 +14,18 @@ export default defineConfig({
         { label: 'Guides', items: [{ autogenerate: { directory: 'guides' } }] },
         { label: 'Reference', items: [{ autogenerate: { directory: 'reference' } }] },
         { label: 'Troubleshooting', items: [{ autogenerate: { directory: 'troubleshooting' } }] },
+        {
+          label: 'HOL-0499 Lab',
+          items: [
+            'lab/overview',
+            'lab/tools',
+            { label: 'Actual issues', items: [{ autogenerate: { directory: 'lab/issues' } }] },
+            { label: 'Systems',       items: [{ autogenerate: { directory: 'lab/systems' } }] },
+            { label: 'Releases',      items: [{ autogenerate: { directory: 'lab/releases' } }] },
+            'lab/graphic-vs-manual',
+            'lab/sources',
+          ],
+        },
       ],
     }),
   ],
