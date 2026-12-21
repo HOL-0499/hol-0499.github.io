@@ -1,0 +1,12 @@
+/* Normal pages: slightly wider than the 45rem default */
+:root {
+  --sl-content-width: 52rem;
+}
+
+/* Pages that contain <div class="wide-page"></div> use the full available width */
+main:has(.wide-page) {
+  --sl-content-width: 200rem;
+}
+main:has(.wide-page) .sl-markdown-content {
+  max-width: none;
+}
