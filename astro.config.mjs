@@ -18,6 +18,7 @@ export default defineConfig({
           label: 'HOL-0499 Lab',
           items: [
             'lab/overview',
+            'lab/topology',
             'lab/tools',
             { label: 'Actual issues', items: [{ autogenerate: { directory: 'lab/issues' } }] },
             { label: 'Systems',       items: [{ autogenerate: { directory: 'lab/systems' } }] },
